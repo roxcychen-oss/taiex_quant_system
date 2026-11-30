@@ -1,6 +1,9 @@
-### 📱 掃描查看台股資產配置網頁
+⚓️**因為市場上的各項金融資訊都是獨自存在，所以建立這個內網供我個人在投資理財上使用。**
+### 📱 掃描觀看系統操作示範影片
 
-![台股資產配置網頁 QR Code](https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://roxcychen-oss.github.io/taiex_quant_system/)
+[![系統操作示範影片 QR Code](https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://youtu.be/3fs8SrjJxb8)](https://youtu.be/3fs8SrjJxb8)
+
+> 👉 **電腦版檢視**：[點此直接開啟系統操作示範影片 (YouTube)](https://youtu.be/3fs8SrjJxb8)
 
 #  台灣股市 20 年量化研究暨智慧決策系統 
 
