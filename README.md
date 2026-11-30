@@ -1,6 +1,6 @@
 ### 📱 掃描查看台股資產配置網頁
 
-![台股資產配置網頁 QR Code](https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://roxcychen-oss.github.io.com/tanex_quant_system)
+![台股資產配置網頁 QR Code](https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://roxcychen-oss.github.io/taiex_quant_system/)
 
 #  台灣股市 20 年量化研究暨智慧決策系統 
 
